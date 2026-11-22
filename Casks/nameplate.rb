@@ -1,8 +1,8 @@
 cask 'nameplate' do
-  version '0.6.1'
-  sha256 'c0487f6ea3b0467ae5bc228fc4fa6e5648d5708c8067a651172753400e533f47'
+  version '0.6.2'
+  sha256 '6c96e6ea046a91cb83e7b9b22a92613b6e7f569f354fdcdfa62bb78a2c1d8a43'
 
-  url 'https://github.com/prnvbn/Nameplate/releases/download/v0.6.1/Nameplate-0.6.1-macos-arm64.dmg'
+  url 'https://github.com/prnvbn/Nameplate/releases/download/v0.6.2/Nameplate-0.6.2-macos-arm64.dmg'
   name 'Nameplate'
   desc 'Readable window labels in macOS Mission Control'
   homepage 'https://github.com/prnvbn/Nameplate'
