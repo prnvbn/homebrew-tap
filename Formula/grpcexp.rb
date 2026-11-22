@@ -3,29 +3,29 @@ class Grpcexp < Formula
   homepage "https://github.com/prnvbn/grpcexp"
   license "MIT"
 
-  version "0.0.16"
+  version "0.0.17"
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/prnvbn/grpcexp/releases/download/v#{version}/grpcexp-darwin-arm64"
-      sha256 "9426adf43a3f9eebb28196ebdf7a6077c141d489be7085b894fedc2f59d3c4dd"
+      sha256 "ebe165f554025b7f2387421ae106e0add6c62d5078baa5b79f87002a892842f1"
     end
 
     if Hardware::CPU.intel?
       url "https://github.com/prnvbn/grpcexp/releases/download/v#{version}/grpcexp-darwin-amd64"
-      sha256 "a1296c1b34f1b96c16c7baf2587320e3aef0948be56426adc16e817adb7828b0"
+      sha256 "ed61b9fd9a50096c6bfaeedcc33ee7de4af3b10457a9d02a526f75c6af249c1a"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
       url "https://github.com/prnvbn/grpcexp/releases/download/v#{version}/grpcexp-linux-arm64"
-      sha256 "94823ca5013c6485cb3681ea26263ebacb3f9962912a65c14ecd319224238f3b"
+      sha256 "9a01d7b181ef564a5246fba8d93cb55e644d927d44dc3f5536735f6ab0f83667"
     end
 
     if Hardware::CPU.intel?
       url "https://github.com/prnvbn/grpcexp/releases/download/v#{version}/grpcexp-linux-amd64"
-      sha256 "a97c9e5b70ddc317334c3006acb90461f72351b97d0f8347fdd3bf1efbf299d3"
+      sha256 "d35665e85b26045e36a2100910d6a840f1fd69b4c1ab98e5fcb944b1096120c3"
     end
   end
 
